@@ -17,7 +17,7 @@ const TONE_MAPPING_MODES = {
 const PostEffects = () => {
    const { threshold, intensity } = useControls('bloom', {
       threshold: { value: 0, min: 0, max: 1, step: 0.01 },
-      intensity: { value: 3, min: 0, max: 5, step: 0.01 },
+      intensity: { value: 5, min: 0, max: 5, step: 0.01 },
    })
 
    const { mode, exposure } = useControls('tonemapping', {

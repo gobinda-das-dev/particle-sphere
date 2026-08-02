@@ -1,4 +1,3 @@
-uniform vec3 uBackground;
 
 uniform vec3 uC1;
 uniform vec3 uC2;
@@ -22,7 +21,11 @@ void main() {
    vec3 finalColor = mix(uC1, uC2, brightness);
    finalColor *= dot(finalColor, normal);
    
-   float alpha= dot(finalColor, LUM);
+   float alpha = dot(finalColor, LUM);
+
+   float d = length(gl_PointCoord.xy - vec2(0.5));
+   alpha *= smoothstep(0.5, 0.0, d);
+
 
    gl_FragColor = vec4(finalColor, alpha);
 }

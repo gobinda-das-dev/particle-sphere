@@ -63,7 +63,7 @@ const ThreeDSphere = () => {
         </mesh>
 
         <points material={matPoints} scale={1.0025}>
-          <icosahedronGeometry args={[1, 64]} />
+          <icosahedronGeometry args={[1, 72]} />
         </points>
       </group>
 
