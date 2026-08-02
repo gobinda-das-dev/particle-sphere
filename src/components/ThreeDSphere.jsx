@@ -22,23 +22,25 @@ const matPoints = new ShaderMaterial({
   vertexShader,
   fragmentShader: pointFragmentShader,
   uniforms: uniforms,
+  transparent: true
 });
 
 const matSphere = new ShaderMaterial({
   vertexShader,
   fragmentShader: sphereFragmentShader,
   uniforms: uniforms,
+  transparent: true
 });
 
 const ThreeDSphere = () => {
-  const params = useControls({
+  const params = useControls('sphere', {
     randomNumber: { value: 0, min: 0, max: 1, step: 0.01 },
     scale: { value: 0.08, min: 0, max: 1, step: 0.01 },
     detail: { value: 3.3, min: 0, max: 10, step: 0.1 },
     speed: { value: 0.4, min: 0, max: 10, step: 0.1 },
     c1: { value: '#fff' },
     c2: { value: '#054ec3' },
-    sphereColor: { value: '#054ec3' },
+    sphereColor: { value: '#2300d5' },
     bg: { value: '#000' },
   });
 

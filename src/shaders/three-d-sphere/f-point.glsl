@@ -22,6 +22,7 @@ void main() {
    vec3 finalColor = mix(uC1, uC2, brightness);
    finalColor *= dot(finalColor, normal);
    
+   float alpha= dot(finalColor, LUM);
 
-   gl_FragColor = vec4(finalColor, 1.0);
+   gl_FragColor = vec4(finalColor, alpha);
 }
